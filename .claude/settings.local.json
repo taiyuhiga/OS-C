@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew install:*)",
+      "Bash(mkdir:*)",
+      "Bash(find:*)",
+      "Bash(nasm:*)",
+      "Bash(ls:*)",
+      "Bash(qemu-system-x86_64:*)",
+      "Bash(make:*)",
+      "Bash(chmod:*)",
+      "Bash(brew search:*)",
+      "Bash(brew info:*)",
+      "Bash(grep:*)"
+    ],
+    "deny": []
+  }
+}

@@ -1,0 +1,27 @@
+# Bochs設定ファイル - 六芒星OS
+megs: 32
+romimage: file=/usr/share/bochs/BIOS-bochs-latest
+vgaromimage: file=/usr/share/bochs/VGABIOS-lgpl-latest
+
+# フロッピーディスク設定
+floppya: 1_44=build/boot.img, status=inserted
+
+# ブート設定
+boot: floppy
+
+# ログ設定
+log: bochsout.txt
+panic: action=ask
+error: action=report
+info: action=report
+debug: action=ignore
+
+# マウス・キーボード設定
+mouse: enabled=1
+keyboard: keymap=/usr/share/bochs/keymaps/x11-pc-us.map
+
+# CPU設定
+cpu: count=1, ips=1000000
+
+# 表示設定
+display_library: x, options="gui_debug" 

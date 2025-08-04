@@ -1,0 +1,39 @@
+# Bochs configuration file for 05_func_puts
+# Based on the PDF content
+
+# CPU configuration
+cpu: model=core2_penryn_t9600, count=1, ips=50000000
+
+# Memory configuration
+memory: guest=128, host=128
+
+# ROM images
+romimage: file=$BXSHARE/BIOS-bochs-latest
+vgaromimage: file=$BXSHARE/VGABIOS-lgpl-latest
+
+# Boot from floppy A
+boot: floppy
+
+# Floppy disk configuration
+floppya: 1_44=boot.img, status=inserted
+
+# Hard disk (not used for now)
+# ata0: enabled=1, ioaddr1=0x1f0, ioaddr2=0x3f0, irq=14
+
+# Display configuration for macOS
+display_library: sdl2
+
+# Keyboard and mouse
+keyboard: type=mf, serial_delay=250, paste_delay=100000
+mouse: enabled=0
+
+# Log file
+log: bochsout.txt
+
+# Disable the configuration interface
+config_interface: textconfig
+
+# Other settings
+clock: sync=realtime, time0=local
+cpu: count=1, ips=1000000
+megs: 32
